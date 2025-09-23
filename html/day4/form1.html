@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body background="">
+    <h1>university registration form</h1>
+    <p>please fill out the form</p>
+    <hr />
+    <form action="">
+      <h2>personal details</h2>
+      <label for="name">First name:</label>
+      <input type="text" name="name" id="name" placeholder="ajay" required />
+      <br /><br />
+      <label for="surname">Last name:</label>
+      <input type="text" name="surname" id="surname" placeholder="surname" />
+      <br /><br />
+      <label for="dob">dob:</label>
+      <input type="date" name="dob" id="dob" placeholder="birthdate"  required/>
+      <br /><br />
+      <p>gender:</p>
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="male" value="male" /><br />
+      <label for="female">Female</label>
+      <input type="radio" name="gender" id="female" value="female" /><br />
+      <label for="other">other</label>
+      <input type="radio" name="gender" id="other" value="other" />
+      <br /><br />
+      <label for="file">upload your photo:</label><br /><br />
+      <input type="file" name="file" id="file" required/><br /><br />
+      <hr />
+      <h2>contact information</h2>
+      <label for="email">Email:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Example@abc.com"
+      /><br /><br />
+      <label for="mobile">Mo.number:</label>
+      <input type="number" id="mobile" name="mobile"  /><br /><br />
+      <label for="address">Mailing address:</label><br />
+      <textarea
+        name="address"
+        id="address"
+        rows="10"
+        cols="15"
+        placeholder="Give here your mailing address...where post can be sended and received by you"
+      ></textarea>
+      <br />
+      <hr />
+      <h2>Acedmic information:</h2>
+      <label for="course">select your Engineering Branch:</label>
+      <select name="course" id="course">
+        <option value="--choose a option--">--choose a option--</option>
+        <option value="cse">cse</option>
+        <option value="ece>">ece</option>
+        <option value="me">me</option>
+        <option value="data science">data science</option>
+        <option value="AI">AI</option>
+      </select>
+      <br /><br />
+      <label for="semester">Select your current semester:</label>
+      <select name="semester" id="semester">
+        <option value="semester">--Your semester--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="">8</option>
+      </select>
+
+      <br />
+      <h3>Extra curicular activity:</h3>
+
+      <label for="Music">Music</label>
+      <input type="checkbox" name="interest" id="Music" value="Music" />
+
+      <br />
+      <label for="Sports">Sports</label>
+      <input type="checkbox" id="Sports" value="sports" name="interest" />
+
+      <br />
+      <label for="Reading">Reading</label>
+      <input type="checkbox" id="Reading" value="Reading" name="interest" />
+      <br />
+      <label for="Technology">Technology</label>
+      <input
+        type="checkbox"
+        id="Technology"
+        value="Technology"
+        name="interest"
+      />
+      <hr />
+      <h2>Create your account</h2>
+
+      <br />
+      <label for="username">create a username:</label>
+      <input type="text" id="username" name="usename" /><br /><br />
+      <label for="password">create a password:</label>
+      <input type="password" id="password" name="password" /><br /><br />
+      <label for="">security Question:</label>
+      <select name="q" id="q">
+        security question:
+        <option value="q">--select any one question--</option>
+        <option value="birthplace">your birth place</option>
+        <option value="fav.game">fav.game</option>
+        <option value="favplayer">fav player</option>
+        <br />
+      </select><br><br>
+      <label for="Answere">Answere:</label>
+      <input type="text"id="Answere" name="Answere" ><br><br>
+      <input type="checkbox" id="t&c" name="t&c">
+      <label for="t&c">I agree Terms & Conditions</label required><br><br>
+     
+      <button type="submit">Submit</button> 
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+  
+</html>

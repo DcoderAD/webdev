@@ -1,0 +1,41 @@
+/*  TAG BASED SELECTION
+    # ID BASED SELECTION 
+    . CLASS BASED SELECTION */
+h1{
+    background-color: antiquewhite;
+}
+ul{
+    background-color: beige;
+}
+ol{
+    background-color: blanchedalmond;
+}
+#h1-one
+{
+    background-color: aquamarine;
+}
+#h2-two{
+    background-color: blue;
+}
+.one{
+    background-color: rgba(69, 34, 100, 0.697);
+}
+/* h1,h2,ol,li,.one{
+    background-color: rgba(29, 208, 208, 0.8);
+} */
+
+h2{
+    background-color: hsl(hue, saturation, lightness);
+}
+ul{
+    font-size: 20px;
+}
+li{
+    font-size: 1em;
+}
+
+h2{
+    /* font-size: 3rem; */
+    font-size: 10vw;
+}   
+
