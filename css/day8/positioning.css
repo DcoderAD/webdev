@@ -1,4 +1,34 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
 h2{
-    background-color: aqua;
-    position:absolut;
+    background-color: rgb(51, 255, 0);
+    /* relative apni original position reserve kar ke rakhta hai waha koi nahi aa salta hai */
+    position:relative;
+    left: 100px;
+    top: 100px;
 }
+h3{
+    background-color: pink;
+   /* fixed apni location chhod dega  */
+    /* position: fixed;
+    top: 0;
+    left: 50%; */
+}
+h4{
+    background-color: blueviolet;
+    position: sticky;
+    top: 0px;
+}
+ p{
+    background-color: rgb(226, 144, 43);
+    position:absolute ;
+    top: 0px;
+     margin:0px ;
+ }
+
+ div{
+    position: relative;
+    margin:;
+ }

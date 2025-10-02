@@ -1,0 +1,69 @@
+#box{
+    height: 200px;
+    width: 300px;
+    background-color: white;
+    position: relative;
+}
+
+#circle{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 100px;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+
+#box2
+{height: 200px;
+width: 300px;
+background-color: yellow;
+position: relative;
+top: 50px;
+}
+
+
+
+#b1{
+    width: 300px;
+    height: 50px;
+    background-color: aquamarine;
+    position: absolute;
+    top:  75px;
+}
+
+#b2{
+    width: 50px;
+    height: 200px;
+    background-color: aquamarine;
+    position: absolute;
+    left: 70px;
+}
+
+#box3
+{height: 200px;
+width: 300px;
+background-color: rgb(255, 255, 255);
+position: relative;
+top: 100px;
+}
+
+#b4{
+width: 300px;
+    height: 66.6px;
+    background-color: rgb(235, 91, 81);
+    position: absolute;
+    top: 66.66px;
+
+}
+
+#b5{
+
+width: 300px;
+    height: 66.6px;
+    background-color: rgb(5, 28, 231);
+    position: absolute;
+    bottom:0px;
+
+}
